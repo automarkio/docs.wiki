@@ -1,16 +1,25 @@
 Welcome to the automark documentation pages. These pages intend to help you familiarise with the software's interface and make the most of the platform's features. To get started, click on the link that's relevant to what you are looking for
 
-**For Teachers:**
+<hr>
 
+**For Teachers:**
 - Managing your account
-  - Signing up
+  - [Signing up]()
   - Logging in 
   - Requesting teacher access
-  - Restting your password
+  - [Resetting your password](https://github.com/automarkio/docs/wiki/Resetting-your-password)
 - Problems
-
+  - Creating a problem
+  - Deleting a problem
+  - Editing a problem
 - Module and assessments
-  - adding module
+  - Creating a module
+  - Deleting a module
+  - Duplicating a module
+  - Editing a module
+  - Module Managers
+  - 
+<hr>
 
 **For Students:**
 
