@@ -3,16 +3,16 @@ Welcome to the automark documentation pages. These pages intend to help you fami
 <hr>
 
 **For Teachers:**
-- Managing your account
+- **Managing your account**
   - [Signing up (creating an account)](https://github.com/automarkio/docs/wiki/Creating-an-account)
   - [Logging in](https://github.com/automarkio/docs/wiki/Logging-in)
   - [Requesting teacher access](#)
   - [Resetting your password](https://github.com/automarkio/docs/wiki/Resetting-your-password)
-- Problems
+- **Problems**
   - [Creating a problem](https://github.com/automarkio/docs/wiki/Creating-a-new-problem)
   - [Deleting a problem](https://github.com/automarkio/docs/wiki/Deleting-a-problem)
   - [Editing a problem](https://github.com/automarkio/docs/wiki/Editting-a-problem)
-- Module and assessments
+- **Module and assessments**
   - [Creating a module](https://github.com/automarkio/docs/wiki/Creating-a-module)
   - [Deleting a module](https://github.com/automarkio/docs/wiki/Deleting-a-module)
   - [Duplicating a module](https://github.com/automarkio/docs/wiki/Duplicating-a-module)
@@ -23,13 +23,13 @@ Welcome to the automark documentation pages. These pages intend to help you fami
 
 **For Students:**
 
-- Managing your account
+- **Managing your account**
   - [Signing up (creating an account)](https://github.com/automarkio/docs/wiki/Creating-an-account)
   - [Logging in](https://github.com/automarkio/docs/wiki/Logging-in)
   - [Resetting your password](https://github.com/automarkio/docs/wiki/Resetting-your-password)
-- Problems
+- **Problems**
   - Solving a problem
   - Restting your password
-- Modules and assessments
+- **Modules and assessments**
   - Viewing your enrolled modules
   - 
