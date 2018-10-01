@@ -14,16 +14,66 @@ In auto mark your programs will read input from `Standard input` and print out t
 
 ## C
 
-```
+```c
+#include<stdio.h>
+
+int main () {
+  int a, b, c;
+
+  scanf("%d", &a);
+  scanf("%d", &b);
+
+  c = a + b;
+
+  printf("%d", c);
+
+  return 0;
+}
 ```
 
 
 ## C++
 
+```cpp
+#include<iostream>
+
+using namespace std;
+
+int main () {
+  int a, b, c;
+  cin >> a >> b;
+  c = a + b;
+  cout << c;
+  return 0;
+}
+```
+
 ## Java
+```java
+import java.util.*;
+
+// Your class needs to be called Main
+public class Main {
+
+  // Write your main code in the `main` function
+  public static void main(String[] args) {
+    // Use a scanner to read from standard input
+    Scanner s = new Scanner(System.in);
+    int a = s.nextInt();
+    int b = s.nextInt();
+    int c = a + b;
+    System.out.println(c);
+  }
+}
+```
 
 ## Python 2/3
-
+```python
+a = int(input())
+b = int(input())
+c = a + b
+print(c)
+```
 # Dealing with errors
 
 If you see a message such as `compiler error`, `runtime error` or `wrong answer` it means that your answer still has some errors. If it is a compile error, the platform will show you a hint below the editor. If it is a wrong answer, you will be able to see how many of the test cases have passed and how many have not. If it is a runtime error it means that your program crashed while running on the judger side. This could be due to several reasons such as an undefined variable, division by zero, or trying to find the square root of a negative number.
