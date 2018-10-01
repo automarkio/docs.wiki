@@ -1,0 +1,11 @@
+* Inside the module edit page scroll down to student
+* Add Student by Username or email
+![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-10-01+12.06.38.png)
+
+![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-10-01+12.07.03.png)
+
+* Once a student is added you can remove them by clicking "REMOVE"
+* You can also re send the email invitation by clicking re-send "email invitation"
+* You can also remove students who have been added via email invitation by clicking "remove" next to the student email id
+
+![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-10-01+12.13.50.png)
