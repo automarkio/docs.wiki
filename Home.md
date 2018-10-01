@@ -18,7 +18,7 @@ Welcome to the automark documentation pages. These pages intend to help you fami
   - [Duplicating a module](https://github.com/automarkio/docs/wiki/Duplicating-a-module)
   - [Editing a module](https://github.com/automarkio/docs/wiki/Editting-a-module)
   - [Module Managers](https://github.com/automarkio/docs/wiki/Adding-or-removing-managers-to-modules)
-  - 
+
 <hr>
 
 **For Students:**
@@ -32,4 +32,3 @@ Welcome to the automark documentation pages. These pages intend to help you fami
   - Restting your password
 - **Modules and assessments**
   - Viewing your enrolled modules
-  - 
