@@ -22,6 +22,6 @@ How to create a problem?
 
 * Then enter the hidden test cases you would like the students program tested against
 * Then click add problem
-https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-09-25+16.13.30.png
+![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-09-25+16.13.30.png)
 
 * The problem is now added to your own problems
