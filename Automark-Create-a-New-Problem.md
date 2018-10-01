@@ -15,7 +15,7 @@ How to create a problem?
 * Show the difficulty level
 ![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-09-25+16.12.54.png)
 
-* Tag the problem as they type of problem it is. Input, string etc.
+* Tag the problem as the type of problem it is. Input, string etc.
 * Choose the language you would like the problem to be solved in. You can have more than 1 language
 * Enter the sample input you would like the students to see.
 ![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-09-25+16.13.21.png)
