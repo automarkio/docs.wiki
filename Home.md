@@ -4,28 +4,29 @@ Welcome to the automark documentation pages. These pages intend to help you fami
 
 **For Teachers:**
 - Managing your account
-  - [Signing up]()
-  - Logging in 
-  - Requesting teacher access
+  - [Signing up (creating an account)](https://github.com/automarkio/docs/wiki/Creating-an-account)
+  - [Logging in](https://github.com/automarkio/docs/wiki/Logging-in)
+  - [Requesting teacher access](#)
   - [Resetting your password](https://github.com/automarkio/docs/wiki/Resetting-your-password)
 - Problems
-  - Creating a problem
-  - Deleting a problem
-  - Editing a problem
+  - [Creating a problem](https://github.com/automarkio/docs/wiki/Creating-a-new-problem)
+  - [Deleting a problem](https://github.com/automarkio/docs/wiki/Deleting-a-problem)
+  - [Editing a problem](https://github.com/automarkio/docs/wiki/Editting-a-problem)
 - Module and assessments
-  - Creating a module
-  - Deleting a module
-  - Duplicating a module
-  - Editing a module
-  - Module Managers
+  - [Creating a module](https://github.com/automarkio/docs/wiki/Creating-a-module)
+  - [Deleting a module](https://github.com/automarkio/docs/wiki/Deleting-a-module)
+  - [Duplicating a module](https://github.com/automarkio/docs/wiki/Duplicating-a-module)
+  - [Editing a module](https://github.com/automarkio/docs/wiki/Editting-a-module)
+  - [Module Managers](https://github.com/automarkio/docs/wiki/Adding-or-removing-managers-to-modules)
   - 
 <hr>
 
 **For Students:**
 
 - Managing your account
-  - Signing up
-  - Logging in
+  - [Signing up (creating an account)](https://github.com/automarkio/docs/wiki/Creating-an-account)
+  - [Logging in](https://github.com/automarkio/docs/wiki/Logging-in)
+  - [Resetting your password](https://github.com/automarkio/docs/wiki/Resetting-your-password)
 - Problems
   - Solving a problem
   - Restting your password
