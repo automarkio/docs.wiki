@@ -67,8 +67,10 @@ public class Main {
 }
 ```
 
-## Python 2/3
+## Python 2 or 3
+
 ```python
+# Please note the difference between raw_input() and input() in python 2/3
 a = int(input())
 b = int(input())
 c = a + b
