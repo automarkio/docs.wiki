@@ -1,1 +1,0 @@
-This section contains all documentation pages relevant to students.
