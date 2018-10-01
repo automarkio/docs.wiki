@@ -18,9 +18,3 @@
 * Click update assessment to save changes
 
 ![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-10-01+13.16.18.png)
-
-* To Delete an assessment click Remove next to the assessment you wish to delete
-
-
-![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screenshot+2018-10-01+13.20.50.png)
-
