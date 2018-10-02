@@ -1,6 +1,6 @@
-# Solving and testing your program locally
+# Solving and Testing Your Program Locally
 
-Let's take as an example the [`sum of 2 numbers`](http://app.automark.io/problems/140) program. refer to the section bellow to see how to perform input/output operations in the language of your choice. Let's say you were solving this problem in `Python 3`. It could be a good idea to write your program and test it locally before submitting the solution to the system for marking. So, you can launch your favourite editor or [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) and type in the code which you think is the answer. Once you have that, you can compile and run your program locally. You can test the program with the sample inputs (enter them via your keyboard) and make sure that the program outputs the correct output:
+Let's take as an example the [`sum of 2 numbers`](http://app.automark.io/problems/140) program. Refer to the section below to see how to perform input/output operations in the language of your choice. Let's say you were solving this problem in `Python 3`. It could be a good idea to write your program and test it locally before submitting the solution to the system for marking. So, you can launch your favourite editor or [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) and type in the code which you think is the answer. Once you have that, you can compile and run your program locally. You can test the program with the sample inputs (enter them via your keyboard) and make sure that the program outputs the correct output:
 
 ![](https://s3-eu-west-1.amazonaws.com/automarkio-public/docs/images/Screen+Shot+2018-10-01+at+19.54.06.png)
 
@@ -10,7 +10,7 @@ Once you are sure that your program produces the desired output you can copy and
 
 # Tips for solving the problem in multiple languages
 
-In auto mark your programs will read input from `Standard input` and print out the answers to `Standard output` in the required format. This means that you can write your programs as if you were asking a user to enter the parameters from a console application, and print out the answers  
+In Automark your programs will read input from `Standard input` and print out the answers to `Standard output` in the required format. This means that you can write your programs as if you were asking a user to enter the parameters from a console application, and print out the answers  
 
 ## C
 
