@@ -1,3 +1,8 @@
+*In a hurry? Watch this video tour of the basic features of automark*
+
+
+[![](https://i.imgur.com/GHqBwXr.png)](https://www.youtube.com/watch?v=EnEBE7w7WdE)
+
 Welcome to the automark documentation pages. These pages intend to help you familiarise with the software's interface and make the most of the platform's features. To get started, click on the link that's relevant to what you are looking for
 
 <hr>
